@@ -28,3 +28,16 @@ Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları i
 1. Depoyu klonlayın:
    ```bash
    git clone [https://github.com/gokalpdasdelen02-ui/Okul-Projesi.git](https://github.com/gokalpdasdelen02-ui/Okul-Projesi.git)
+
+2. Proje dizinine gidin:
+   cd RandevuSistemi.Web
+
+3. Veritabanını oluşturun (Migration):
+   dotnet ef database update
+
+4. Projeyi çalıştırın:
+   dotnet run
+
+
+   
+
