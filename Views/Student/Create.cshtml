@@ -1,0 +1,82 @@
+@model RandevuSistemi.Web.Models.Student
+
+@{
+    ViewData["Title"] = "Yeni Öğrenci Kaydı";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card border-0 shadow-lg rounded-3">
+                <div class="card-header bg-success text-white p-4 rounded-top">
+                    <h3 class="mb-0 fw-bold">🎓 Yeni Öğrenci Kaydı</h3>
+                    <small>Lütfen öğrenci bilgilerini eksiksiz doldurunuz.</small>
+                </div>
+
+                <div class="card-body p-5">
+                    <form asp-action="Create" method="post">
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Ad</label>
+                                <input asp-for="Ad" class="form-control form-control-lg bg-light"
+                                    placeholder="Örn: Ahmet" />
+                                <span asp-validation-for="Ad" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Soyad</label>
+                                <input asp-for="Soyad" class="form-control form-control-lg bg-light"
+                                    placeholder="Örn: Yılmaz" />
+                                <span asp-validation-for="Soyad" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Öğrenci Numarası</label>
+                                <input asp-for="OgrenciNo" class="form-control" placeholder="Örn: 2023101" />
+                                <span asp-validation-for="OgrenciNo" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Bölüm</label>
+                                <input asp-for="Bolum" class="form-control" placeholder="Örn: Bilgisayar Müh." />
+                                <span asp-validation-for="Bolum" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <hr class="my-4 text-muted">
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-muted">E-Posta Adresi</label>
+                            <input asp-for="Email" class="form-control" type="email"
+                                placeholder="ogrenci@univ.edu.tr" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-bold text-muted">Şifre Belirle</label>
+                            <input asp-for="Sifre" class="form-control" type="password" placeholder="********" />
+                            <span asp-validation-for="Sifre" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg shadow-sm fw-bold">
+                                Kaydı Tamamla
+                            </button>
+                            <a href="/Student" class="btn btn-outline-secondary btn-sm mt-2">İptal ve Listeye Dön</a>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

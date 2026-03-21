@@ -1,0 +1,115 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor Accessor
+@{
+    ViewData["Title"] = "Profilim";
+    var role = User.IsInRole("Akademisyen") ? "Akademisyen" : "Ogrenci";
+    dynamic user = Model;
+
+    // Profil Resmi Var mı? Yoksa Varsayılan Resim Kullan
+    string resimYolu = "/img/profiles/" + (user.ProfilResmi ?? "default.png");
+
+    // Eğer dosya yoksa (silinmişse) yine default kullan
+    // (Bunu View içinde kontrol etmek yerine Controller'da yapmak daha iyidir ama pratik olsun diye buraya yazdık)
+    // Gerçek bir projede null check daha sıkı yapılır.
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card border-0 shadow-lg overflow-hidden">
+                <div class="card-header bg-gradient bg-primary text-white p-4 text-center">
+
+                    <div class="mb-3 position-relative d-inline-block">
+                        <img src="@resimYolu" class="rounded-circle border border-4 border-white shadow-sm bg-white"
+                            style="width: 120px; height: 120px; object-fit: cover;"
+                            onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'" />
+                    </div>
+
+                    <h3 class="fw-bold">@user.Ad @(role == "Ogrenci" ? user.Soyad : "")</h3>
+                    <p class="mb-0 text-white-50">@role Hesabı</p>
+                </div>
+
+                <div class="card-body p-5">
+
+                    @if (ViewBag.Mesaj != null)
+                    {
+                        <div class="alert alert-success shadow-sm mb-4 fw-bold text-center border-0 bg-success text-white">
+                            @ViewBag.Mesaj
+                        </div>
+                    }
+
+                    <form asp-action="ProfileUpdate" method="post" enctype="multipart/form-data">
+
+                        <div class="row g-3">
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold text-muted">Profil Fotoğrafı Güncelle</label>
+                                <input type="file" name="profilResmi" class="form-control" accept=".jpg,.jpeg,.png" />
+                                <div class="form-text text-muted">Sadece .jpg veya .png formatında resim yükleyiniz.
+                                </div>
+                            </div>
+
+                            <hr class="my-3 opacity-25">
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Adınız</label>
+                                <input type="text" name="ad" class="form-control form-control-lg bg-light"
+                                    value="@user.Ad" required />
+                            </div>
+
+                            @if (role == "Ogrenci")
+                            {
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-muted">Soyadınız</label>
+                                    <input type="text" name="soyad" class="form-control form-control-lg bg-light"
+                                        value="@user.Soyad" required />
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-muted">Ünvanınız</label>
+                                    <select name="unvan" class="form-select form-select-lg bg-light">
+                                        <option value="Prof. Dr." selected="@(user.Unvan == "Prof. Dr.")">Prof. Dr.</option>
+                                        <option value="Doç. Dr." selected="@(user.Unvan == "Doç. Dr.")">Doç. Dr.</option>
+                                        <option value="Dr. Öğr. Üyesi" selected="@(user.Unvan == "Dr. Öğr. Üyesi")">Dr. Öğr.
+                                            Üyesi</option>
+                                        <option value="Arş. Gör." selected="@(user.Unvan == "Arş. Gör.")">Arş. Gör.</option>
+                                        <option value="Öğr. Gör." selected="@(user.Unvan == "Öğr. Gör.")">Öğr. Gör.</option>
+                                    </select>
+                                </div>
+                            }
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold text-muted">E-Posta Adresi</label>
+                                <input type="email" name="email" class="form-control form-control-lg bg-light"
+                                    value="@user.Email" required />
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold text-muted">Şifre</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white border-end-0">🔑</span>
+                                    <input type="text" name="sifre"
+                                        class="form-control form-control-lg bg-light border-start-0" value="@user.Sifre"
+                                        required />
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="my-4 text-muted opacity-25">
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg shadow fw-bold">
+                                💾 Değişiklikleri Kaydet
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

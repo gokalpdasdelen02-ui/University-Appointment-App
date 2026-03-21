@@ -1,0 +1,105 @@
+@model IEnumerable<RandevuSistemi.Web.Models.Appointment>
+
+@{
+    ViewData["Title"] = "Programım";
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold text-dark">📋 Programım</h2>
+            <p class="text-muted">Açtığınız randevu saatlerinin durumu.</p>
+        </div>
+        <a asp-action="Create" class="btn btn-warning shadow-sm fw-bold">
+            <span class="fs-5">+</span> Yeni Saat Ekle
+        </a>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-12">
+            <div class="card border-0 shadow rounded-3 overflow-hidden">
+                <div class="card-header bg-warning text-dark p-3">
+                    <h5 class="mb-0 fw-bold">📅 Randevu Listem</h5>
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-hover mb-0 align-middle">
+                        <thead class="bg-light">
+                            <tr>
+                                <th class="p-3 ps-4">Tarih</th>
+                                <th class="p-3">Saat</th>
+                                <th class="p-3">Durum</th>
+                                <th class="p-3 text-end pe-4">Yönetim</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td class="ps-4 fw-bold text-dark">
+                                        @item.Tarih.ToString("dd MMMM yyyy")
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-light text-dark border px-3 py-2 rounded-pill">
+                                            ⏰ @item.Tarih.ToString("HH:mm")
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        @if (item.Tarih < DateTime.Now && item.IsAvailable)
+                                        {
+                                            // 1. Tarih geçmiş ve kimse almamışsa
+                                            <span
+                                                class="badge bg-secondary bg-opacity-10 text-secondary border border-secondary px-3 py-2 rounded-pill">
+                                                ⌛ Süresi Doldu
+                                            </span>
+                                        }
+                                        else if (item.IsAvailable)
+                                        {
+                                            // 2. Tarih gelmemiş ve boşsa
+                                            <span
+                                                class="badge bg-success bg-opacity-10 text-success border border-success px-3 py-2 rounded-pill">
+                                                Boş (Öğrenci Bekleniyor)
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            // 3. Doluysa
+                                            <div class="d-flex align-items-center">
+                                                <span
+                                                    class="badge bg-danger bg-opacity-10 text-danger border border-danger px-3 py-2 rounded-pill me-2">
+                                                    Dolu
+                                                </span>
+                                                @if (item.Student != null)
+                                                {
+                                                    <span class="small fw-bold text-dark">
+                                                        👤 @item.Student.Ad @item.Student.Soyad
+                                                    </span>
+                                                }
+                                            </div>
+                                        }
+                                    </td>
+
+                                    <td class="text-end pe-4">
+                                        <a asp-action="Delete" asp-route-id="@item.Id"
+                                            class="btn btn-outline-danger btn-sm fw-bold shadow-sm btn-sil">
+                                            🗑️ Sil
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+
+                    @if (!Model.Any())
+                    {
+                        <div class="text-center p-5">
+                            <span style="font-size: 3rem;">🗓️</span>
+                            <h5 class="mt-3 text-muted">Henüz oluşturduğunuz bir randevu saati yok.</h5>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

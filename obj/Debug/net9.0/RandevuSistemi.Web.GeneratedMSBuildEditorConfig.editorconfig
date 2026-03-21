@@ -1,0 +1,117 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = RandevuSistemi.Web
+build_property.RootNamespace = RandevuSistemi.Web
+build_property.ProjectDir = /Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Academician/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNhZGVtaWNpYW4vQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Academician/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNhZGVtaWNpYW4vRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Academician/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNhZGVtaWNpYW4vSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Account/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9Qcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWRtaW4vSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Appointment/Calendar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnQvQ2FsZW5kYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Appointment/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnQvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Appointment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnQvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Appointment/Join.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnQvSm9pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Appointment/MyAppointments.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnQvTXlBcHBvaW50bWVudHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Appointment/MySchedule.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBwb2ludG1lbnQvTXlTY2hlZHVsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Student/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3R1ZGVudC9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Student/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3R1ZGVudC9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Student/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3R1ZGVudC9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gokalpdasdelen/Desktop/Gökalp Daşdelen_Akademik Randevu Sistemi/Randevu Sistemi Kod/RandevuSistemi.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-98rtupcf59

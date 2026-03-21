@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Toplu Randevu Oluştur";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow border-0">
+                <div class="card-header bg-primary text-white p-4">
+                    <h3 class="mb-0">⚡ Toplu Randevu Oluşturucu</h3>
+                    <p class="mb-0 opacity-75">Tek seferde o günün tüm saatlerini açın.</p>
+                </div>
+
+                <div class="card-body p-5">
+
+                    @if (ViewBag.Hata != null)
+                    {
+                        <div class="alert alert-danger text-center fw-bold shadow-sm mb-4">
+                            @ViewBag.Hata
+                        </div>
+                    }
+
+                    <form asp-action="Create" method="post">
+
+                        <div class="row g-3">
+                            <div class="col-12">
+                                <label class="form-label fw-bold">📅 Randevu Tarihi</label>
+                                <input type="date" name="tarih" class="form-control form-control-lg bg-light"
+                                    required />
+                                <div class="form-text">Hangi güne randevu açılacak?</div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">⏰ Başlangıç</label>
+                                <input type="time" name="baslangicSaat" class="form-control form-control-lg"
+                                    value="09:00" required />
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">🏁 Bitiş</label>
+                                <input type="time" name="bitisSaat" class="form-control form-control-lg" value="17:00"
+                                    required />
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold">⏱️ Süre (Dk)</label>
+                                <input type="number" name="sure" class="form-control form-control-lg" value="30"
+                                    min="10" step="5" required />
+                            </div>
+                        </div>
+
+                        <div class="alert alert-info mt-4 border-0 bg-info bg-opacity-10">
+                            <i class="bi bi-info-circle-fill"></i>
+                            Örneğin: <strong>09:00</strong> ile <strong>10:00</strong> arası, <strong>30 dk</strong>
+                            süre seçerseniz; sistem <strong>09:00</strong> ve <strong>09:30</strong> olmak üzere 2
+                            randevu oluşturur.
+                        </div>
+
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-primary btn-lg fw-bold shadow">
+                                🚀 Randevuları Oluştur
+                            </button>
+                            <a asp-action="Index" class="btn btn-light border">İptal</a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

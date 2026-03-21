@@ -1,0 +1,68 @@
+@model RandevuSistemi.Web.Models.Student
+
+@{
+    ViewData["Title"] = "Öğrenci Düzenle";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card border-0 shadow-lg rounded-3">
+                <div class="card-header bg-success text-white p-4 rounded-top">
+                    <h3 class="mb-0 fw-bold">✏️ Öğrenci Bilgilerini Düzenle</h3>
+                    <small>Öğrenci kaydını güncelliyorsunuz.</small>
+                </div>
+
+                <div class="card-body p-5">
+                    <form asp-action="Edit" method="post">
+
+                        <input type="hidden" asp-for="Id" />
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Ad</label>
+                                <input asp-for="Ad" class="form-control form-control-lg bg-light" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Soyad</label>
+                                <input asp-for="Soyad" class="form-control form-control-lg bg-light" />
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Öğrenci Numarası</label>
+                                <input asp-for="OgrenciNo" class="form-control" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-muted">Bölüm</label>
+                                <input asp-for="Bolum" class="form-control" />
+                            </div>
+                        </div>
+
+                        <hr class="my-4 text-muted">
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-muted">E-Posta Adresi</label>
+                            <input asp-for="Email" class="form-control" type="email" />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-bold text-muted">Şifre</label>
+                            <input asp-for="Sifre" class="form-control" type="text" />
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg shadow-sm fw-bold">
+                                Kaydı Güncelle
+                            </button>
+                            <a href="/Student" class="btn btn-outline-secondary btn-sm mt-2">Vazgeç</a>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,79 @@
+@model RandevuSistemi.Web.Models.Academician
+
+@{
+    ViewData["Title"] = "Yeni Hoca Ekle";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-0">
+                <div class="card-header bg-primary text-white p-4">
+                    <h4 class="mb-0 fw-bold">👨‍🏫 Yeni Akademisyen Ekle</h4>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Unvan" class="form-label fw-bold">Ünvan</label>
+                            <select asp-for="Unvan" class="form-select">
+                                <option value="">Seçiniz...</option>
+                                <option value="Arş. Gör.">Arş. Gör.</option>
+                                <option value="Dr. Öğr. Üyesi">Dr. Öğr. Üyesi</option>
+                                <option value="Doç. Dr.">Doç. Dr.</option>
+                                <option value="Prof. Dr.">Prof. Dr.</option>
+                            </select>
+                            <span asp-validation-for="Unvan" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Ad" class="form-label fw-bold">Ad Soyad</label>
+                            <input asp-for="Ad" class="form-control" placeholder="Örn: Ahmet Yılmaz" />
+                            <span asp-validation-for="Ad" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Bolum" class="form-label fw-bold">Bölüm</label>
+                            <select asp-for="Bolum" class="form-select">
+                                <option value="">Bir Bölüm Seçiniz...</option>
+                                @if (ViewBag.Bolumler != null)
+                                {
+                                    foreach (var bolum in ViewBag.Bolumler as List<string>)
+                                    {
+                                        <option value="@bolum">@bolum</option>
+                                    }
+                                }
+                            </select>
+                            <span asp-validation-for="Bolum" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label fw-bold">E-Posta</label>
+                            <input asp-for="Email" type="email" class="form-control"
+                                placeholder="hoca@universite.edu.tr" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Sifre" class="form-label fw-bold">Şifre</label>
+                            <input asp-for="Sifre" type="password" class="form-control" />
+                            <span asp-validation-for="Sifre" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success fw-bold shadow-sm">💾 Kaydet</button>
+                            <a asp-action="Index" class="btn btn-light border">İptal</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

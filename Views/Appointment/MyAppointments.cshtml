@@ -1,0 +1,73 @@
+@model IEnumerable<RandevuSistemi.Web.Models.Appointment>
+
+@{
+    ViewData["Title"] = "Randevularım";
+}
+
+<div class="container mt-5">
+    <h2 class="fw-bold mb-4 text-primary">📌 Randevularım</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center p-5 shadow-sm border-0">
+            <h4 class="alert-heading">Henüz Randevunuz Yok</h4>
+            <p>Aktif veya geçmiş bir randevunuz bulunmamaktadır.</p>
+            <hr>
+            <a asp-action="Index" class="btn btn-primary fw-bold px-4">
+                🔍 Yeni Randevu Ara
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 transition-hover">
+                        <div class="card-header @(item.Tarih < DateTime.Now ? "bg-secondary" : "bg-primary") text-white py-3">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">
+                                    @(item.Tarih < DateTime.Now ? "Geçmiş Randevu" : "Aktif Randevu")
+                                </span>
+                                <i class="bi bi-calendar-check fs-5"></i>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-dark mb-3">
+                                @item.Academician.Unvan @item.Academician.Ad
+                            </h5>
+                            <p class="card-text text-muted mb-2">
+                                <i class="bi bi-building me-2"></i> @item.Academician.Bolum
+                            </p>
+                            <p class="card-text text-muted mb-2">
+                                <i class="bi bi-clock me-2"></i>
+                                <span class="text-dark fw-bold">@item.Tarih.ToString("dd.MM.yyyy HH:mm")</span>
+                            </p>
+
+                            @if (item.Tarih < DateTime.Now)
+                            {
+                                <span class="badge bg-secondary">Tamamlandı</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-success">Onaylandı</span>
+                            }
+                        </div>
+
+                        @if (item.Tarih > DateTime.Now)
+                        {
+                            <div class="card-footer bg-white border-top-0 pb-3 pt-0">
+                                <a asp-action="Cancel" asp-route-id="@item.Id" class="btn btn-outline-danger w-100 fw-bold btn-sil"
+                                    title="Randevuyu İptal Et">
+                                    ❌ İptal Et
+                                </a>
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,60 @@
+@model RandevuSistemi.Web.Models.Appointment
+
+@{
+    ViewData["Title"] = "Randevu Onayı";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-gradient bg-primary text-white text-center p-4">
+                    <h3 class="fw-bold mb-0">Randevu Onayı</h3>
+                    <p class="mb-0 opacity-75">Lütfen randevu detaylarını kontrol ediniz.</p>
+                </div>
+
+                <div class="card-body p-5 text-center">
+
+                    <div class="mb-4">
+                        <span class="d-block text-muted small text-uppercase fw-bold ls-1">Akademisyen</span>
+                        <h4 class="fw-bold text-dark mt-1">@Model.Academician.Unvan @Model.Academician.Ad</h4>
+                        <span class="badge bg-light text-dark border shadow-sm">@Model.Academician.Bolum</span>
+                    </div>
+
+                    <hr class="my-4 opacity-25">
+
+                    <div class="mb-4">
+                        <span class="d-block text-muted small text-uppercase fw-bold ls-1">Tarih ve Saat</span>
+                        <h2 class="display-6 fw-bold text-primary">
+                            @Model.Tarih.ToString("dd MMMM dddd")
+                        </h2>
+                        <h3 class="fw-bold text-dark mt-2">
+                            @Model.Tarih.ToString("HH:mm") <span class="text-muted fs-6">-
+                                @Model.Tarih.AddMinutes(30).ToString("HH:mm")</span>
+                        </h3>
+                    </div>
+
+                    <div
+                        class="alert alert-warning border-0 d-flex align-items-center justify-content-center gap-2 mb-4">
+                        <i class="bi bi-info-circle-fill"></i>
+                        <span class="small text-start">Randevuyu aldıktan sonra iptal etmek için "Randevularım"
+                            sayfasını kullanabilirsiniz.</span>
+                    </div>
+
+                    <form asp-action="Join" method="post">
+                        <input type="hidden" asp-for="Id" />
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg fw-bold shadow-sm transition-hover">
+                                ✅ Evet, Randevuyu Onayla
+                            </button>
+                            <a asp-action="Index" class="btn btn-light border fw-bold text-muted">Vazgeç</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
