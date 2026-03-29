@@ -5,7 +5,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![MVC](https://img.shields.io/badge/Architecture-MVC-success?style=for-the-badge)
 
-Üniversite kampüslerindeki randevu karmaşasını, e-posta trafiğini ve kapı önü beklemelerini ortadan kaldırmak amacıyla geliştirilmiş, çok kullanıcılı ve duyarlı (responsive) bir web uygulamasıdır.
+Üniversite kampüslerindeki randevu karmaşasını, e-posta trafiğini ve kapı önü beklemelerini ortadan kaldırmak amacıyla geliştirilmiş, çok kullanıcılı ve duyarlı bir web uygulamasıdır.
 
 ## 🚀 Özellikler
 
