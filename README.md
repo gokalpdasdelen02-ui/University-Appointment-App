@@ -27,7 +27,7 @@ Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları i
 
 1. Depoyu klonlayın:
    ```bash
-   git clone [https://github.com/gokalpdasdelen02-ui/Okul-Projesi.git](https://github.com/gokalpdasdelen02-ui/Okul-Projesi.git)
+   git clone [https://github.com/gokalpdasdelen02-ui/University-Appointment-App.git]
 
 2. Proje dizinine gidin:
    cd RandevuSistemi.Web
