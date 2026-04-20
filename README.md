@@ -5,7 +5,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![MVC](https://img.shields.io/badge/Architecture-MVC-success?style=for-the-badge)
 
-Üniversite kampüslerindeki randevu karmaşasını, e-posta trafiğini ve kapı önü beklemelerini ortadan kaldırmak amacıyla geliştirilmiş, çok kullanıcılı ve duyarlı bir web uygulamasıdır.
+ASP.NET Core MVC ile geliştirilmiş, akademisyen ve öğrenciler arasındaki randevu süreçlerini dijitalleştiren çok kullanıcılı bir web uygulaması. Rol bazlı yetkilendirme, dinamik müsaitlik yönetimi, randevu oluşturma ve yönetim paneli özellikleri içerir.
 
 ## 🚀 Özellikler
 
