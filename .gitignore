@@ -1,0 +1,25 @@
+# .NET build outputs
+bin/
+obj/
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# macOS
+.DS_Store
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Environment
+.env
+
+# Logs
+*.log
